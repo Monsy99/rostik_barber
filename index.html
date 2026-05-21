@@ -22,6 +22,7 @@
       <div class="nav-right">
         <ul class="nav-links">
           <li><a href="#services" data-i18n="nav_services">Usługi</a></li>
+          <li><a href="#studio" data-i18n="nav_studio">Studio</a></li>
           <li><a href="#visit" data-i18n="nav_visit">Dojazd</a></li>
           <li><a href="#gallery" data-i18n="nav_gallery">Galeria</a></li>
           <li><a href="#prices" data-i18n="nav_prices">Cennik</a></li>
@@ -41,6 +42,7 @@
     <!-- MOBILE MENU -->
     <div class="mobile-menu" id="mobileMenu">
       <a href="#services" onclick="closeMenu()" data-i18n="nav_services">Usługi</a>
+      <a href="#studio" onclick="closeMenu()" data-i18n="nav_studio">Studio</a>
       <a href="#visit" onclick="closeMenu()" data-i18n="nav_visit">Dojazd</a>
       <a href="#gallery" onclick="closeMenu()" data-i18n="nav_gallery">Galeria</a>
       <a href="#prices" onclick="closeMenu()" data-i18n="nav_prices">Cennik</a>
@@ -71,32 +73,12 @@
       </div>
 
       <div class="hero-right">
-        <div class="hero-img-wrap">
-          <!--
-            Replace the placeholder below with the actual photo:
-            <img src="assets/images/rostik.jpg" class="hero-photo" alt="Rostik">
-          -->
-          <div class="photo-placeholder">
-            <div class="photo-placeholder-icon">
-              <svg
-                width="26"
-                height="26"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.3"
-              >
-                <circle cx="12" cy="8" r="4" />
-                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
-              </svg>
-            </div>
-            <p data-i18n="photo_ph">Zdjęcie Rostika tutaj<br />Add Rostik's photo here</p>
-            <code>assets/images/rostik.jpg</code>
+        <div class="hero-photo-frame">
+          <img src="assets/images/hero.jpeg" class="hero-photo" alt="Rostik">
+          <div class="hero-stat">
+            <strong>5★</strong>
+            <span data-i18n="hero_stat">Ocena klientów</span>
           </div>
-        </div>
-        <div class="hero-stat">
-          <strong>5★</strong>
-          <span data-i18n="hero_stat">Ocena klientów</span>
         </div>
       </div>
     </section>
@@ -162,6 +144,65 @@
           <div class="service-desc" data-i18n="s6d">
             Pełna stylizacja dla pana młodego i grupy. Rezerwacja z
             wyprzedzeniem.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="thin-line"></div>
+
+    <!-- ─── STUDIO ─── -->
+    <section class="studio" id="studio">
+      <div class="studio-wrap">
+        <div class="reveal">
+          <div class="section-tag" data-i18n="studio_tag">Gdzie pracuję</div>
+          <h2 class="section-title">MIRROR<br /><span class="accent">BARBERSHOP</span></h2>
+          <p class="section-desc" style="margin-top: 1rem" data-i18n="studio_desc">
+            Na co dzień przyjmuję w Mirror Barbershop — jednym z najlepiej ocenianych
+            salonów we Wrocławiu. Zajdź na Nyską lub zarezerwuj wizytę online przez Booksy.
+          </p>
+          <br /><br />
+          <a
+            href="https://booksy.com/pl-pl/338656_mirror-barbershop_barber-shop_13750_wroclaw"
+            target="_blank"
+            class="btn-primary reveal d1"
+            data-i18n="studio_cta"
+          >Zarezerwuj przez Booksy</a>
+        </div>
+
+        <div class="studio-panel reveal d1">
+          <div class="studio-info-row">
+            <div class="studio-info-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div class="studio-info-text">
+              <strong data-i18n="studio_addr_label">Adres</strong>
+              <span>Nyska 57/6B, Wrocław<br />wejście od podwórka · Krzyki</span>
+            </div>
+          </div>
+
+          <div class="studio-info-row">
+            <div class="studio-info-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div class="studio-info-text">
+              <strong data-i18n="studio_rating_label">Ocena na Booksy</strong>
+              <span>5.0 ★ · <span data-i18n="studio_reviews">254 opinie</span></span>
+            </div>
+          </div>
+
+          <div class="studio-divider"></div>
+
+          <div class="studio-amenities">
+            <span class="studio-amenity" data-i18n="amen_parking">Parking</span>
+            <span class="studio-amenity" data-i18n="amen_wifi">Wi-Fi</span>
+            <span class="studio-amenity" data-i18n="amen_card">Płatność kartą</span>
+            <span class="studio-amenity" data-i18n="amen_access">Dostępność</span>
+            <span class="studio-amenity" data-i18n="amen_kids">Przyjazne dzieciom</span>
           </div>
         </div>
       </div>
